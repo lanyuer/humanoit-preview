@@ -1,0 +1,1 @@
+function h(r,c){const n=r?.[c]?.relax,o=(e,t,u,s)=>Number.isFinite(e)?Math.max(t,Math.min(u,e)):s,a=(e,t)=>o(r?.[c]?.[e]??r?.[e],0,t,0)/t,l=1+Math.max(a("toePacking",100),a("toeGather",100))*(1+a("toeWebDepth",7));return{enabled:n?.enabled===!0,curl:[4,16,24,28,14].map((e,t)=>o(n?.curl?.[t],-20,t===4?37:42,e/l)),tip:o(n?.tip,0,100,45)}}export{h as r};
